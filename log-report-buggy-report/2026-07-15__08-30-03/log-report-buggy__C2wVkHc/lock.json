@@ -1,0 +1,32 @@
+{
+    "schema_version": 1,
+    "task": {
+        "name": "log-report-buggy",
+        "type": "local",
+        "digest": "sha256:98e51700049e4de102bc8a7383182e365bf347cd1b7b61fc040d3ca476601619",
+        "path": "/tmp/claude-1000/-home-deepanshu-pratik-Downloads-dynamo-project/a37d6d0a-be09-4fff-9d52-7a87179bf487/scratchpad/log-report-buggy"
+    },
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "agent": {
+        "name": "oracle",
+        "skills": [],
+        "extra_allowed_hosts": [],
+        "kwargs": {},
+        "mcp_servers": []
+    },
+    "skills": [],
+    "environment": {
+        "type": "docker",
+        "force_build": false,
+        "delete": true,
+        "cpu_enforcement_policy": "auto",
+        "memory_enforcement_policy": "auto",
+        "extra_docker_compose": [],
+        "kwargs": {},
+        "extra_allowed_hosts": []
+    },
+    "verifier": {
+        "disable": false
+    }
+}
