@@ -1,0 +1,17 @@
+Skipping image OS validation for hb__8223abe7fae945bc0724e2d3ad0b700c: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/app/report.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/home/deepanshu-pratik/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+  File "/home/deepanshu-pratik/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1025, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/home/deepanshu-pratik/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 1010, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "/home/deepanshu-pratik/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+  File "/home/deepanshu-pratik/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker.py", line 631, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__ozv6zvk__env --project-directory /home/deepanshu-pratik/Downloads/dynamo_project/log-report/environment -f /tmp/tmpkyschict/log-report__oZv6ZvK__env-docker-compose-resources.json -f /home/deepanshu-pratik/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /tmp/tmp5q2rhdi1/docker-compose-mounts.json cp main:/app/report.json jobs/2026-07-15__08-26-42/log-report__oZv6ZvK/artifacts/app/report.json. Return code: 1. Stdout:  log-report__ozv6zvk__env-main-1 copy log-report__ozv6zvk__env-main-1:/app/report.json to jobs/2026-07-15__08-26-42/log-report__oZv6ZvK/artifacts/app/report.json Copying
+Error response from daemon: Could not find the file /app/report.json in container 7a6189900642c4013ef41107df41458affbf814f399f544105e23fd859d72354
+. Stderr: None. 
